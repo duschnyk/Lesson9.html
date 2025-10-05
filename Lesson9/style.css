@@ -1,0 +1,21 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    width: 800px;
+    margin: auto;
+
+
+
+
+}
+
+.header {
+    text-align: center;
+}
+.id_agreement {
+    text-align: left;
+}
+.allign_column {
+    flex-direction: column;
+}
